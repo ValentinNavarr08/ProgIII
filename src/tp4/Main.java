@@ -1,10 +1,6 @@
 package ProgramacionIII.tp4;
 
-import javafx.geometry.VerticalDirection;
 
-import javax.annotation.processing.SupportedSourceVersion;
-import javax.swing.plaf.synth.SynthEditorPaneUI;
-import java.util.Iterator;
 
 public class Main {
 

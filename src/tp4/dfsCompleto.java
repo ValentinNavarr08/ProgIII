@@ -1,7 +1,5 @@
 package ProgramacionIII.tp4;
 
-import sun.awt.image.ImageWatched;
-import sun.rmi.runtime.NewThreadAction;
 
 import java.util.ArrayList;
 import java.util.HashMap;
